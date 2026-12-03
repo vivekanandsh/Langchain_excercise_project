@@ -1,0 +1,14 @@
+Subject: Request for One-Week Extension on Customer Portal Redesign
+
+Hi Priya,
+
+I’m writing to request a one-week extension for the Customer Portal redesign project. The vendor’s payment API arrived five days later than expected, which has delayed our integration schedule.
+
+Currently, about 80% of the UI screens are complete. Given the delay, I propose moving the new completion date to Friday, 18 December. This extension will allow us to maintain high quality without impacting the planned January launch.
+
+Please let me know if you approve this updated timeline or if you’d prefer to discuss it in more detail. It would be helpful to get your feedback by Monday so we can adjust our plans accordingly.
+
+Best regards,
+Daniel Lim
+Senior Frontend Developer
+Brightwave Solutions
